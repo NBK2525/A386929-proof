@@ -1,0 +1,5 @@
+﻿Lean version:
+Lean (version 4.37.0-rc1, x86_64-w64-windows-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+
+Mathlib commit:
+31ce06eaadf4a200c0e1407c5f10953cf606b8f8
