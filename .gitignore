@@ -1,0 +1,5 @@
+# Generated Lake dependencies and build outputs
+/.lake/
+/build/
+*.olean
+*.ilean
