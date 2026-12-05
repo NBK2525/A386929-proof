@@ -1,0 +1,4 @@
+# Keep text files in LF format on every platform.
+* text=auto eol=lf
+# Preserve the exact bytes of the verified proof.
+/A386929_Integrated.lean -text
