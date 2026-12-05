@@ -2,11 +2,11 @@
 
 Author (Human Contributor): TETSUYA UEDA
 
-Revision Date: December 3, 2026 (Publication date to be determined)
+Revision Date: December 3, 2026; contributor review confirmed: December 5, 2026.
 
 License: CC BY 4.0 ([Official License](https://creativecommons.org/licenses/by/4.0/))
 
-Explanatory materials for a proof using AI assistance from ChatGPT and Claude. The corresponding formal proof is A386929\_Integrated.lean. The formal proof has been successfully re-executed in the public folder. It is unconfirmed whether the submitter has fully understood and verified the proof. Unproven conjectures are not addressed.
+Explanatory materials for a proof using AI assistance from ChatGPT and Claude. The corresponding formal proof is A386929\_Integrated.lean. The formal proof has been successfully re-executed in the public folder. The human contributor has reviewed the proof materials and approved publication on December 5, 2026. Unproven conjectures are not addressed.
 
 ## 1. Definitions and Basic Lemmas
 

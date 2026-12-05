@@ -2,11 +2,11 @@
 
 Human contributor: TETSUYA UEDA
 
-Document revision: 2026-12-03 (publication date not yet set).
+Document revision: 2026-12-03; contributor review confirmed: 2026-12-05.
 
 Sequence reference: https://oeis.org/A386929
 
-These materials document AI-assisted mathematical work. The Lean source and supporting notes were prepared with AI assistance (ChatGPT and Claude). The human contributor must review and understand the mathematics and approve publication; that personal review has not yet been confirmed. No claim of OEIS acceptance or exhaustive novelty is made.
+These materials document AI-assisted mathematical work. The Lean source and supporting notes were prepared with AI assistance (ChatGPT and Claude). The human contributor has reviewed the materials, confirms understanding of the mathematics, and approves publication. No claim of OEIS acceptance or exhaustive novelty is made.
 
 ## Files
 
@@ -14,7 +14,7 @@ These materials document AI-assisted mathematical work. The Lean source and supp
 - `A386929_Lean_Verification.txt`: excerpt from the successful repeat Lean run in a separately prepared publication folder on the same Windows PC, including the axiom dependencies.
 - `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`: project and dependency settings.
 - `environment.txt`: locally recorded toolchain and Mathlib commit.
-- `PROOF.md`: AI-assisted Japanese explanatory proof, pending confirmation of the human contributor’s own review.
+- `PROOF.md`: AI-assisted Japanese explanatory proof, reviewed and approved by the human contributor.
 
 ## Reproduce the Lean check
 
@@ -41,6 +41,6 @@ The periodic condition is sufficient, not a characterization of all zeros. The d
 
 ## Publication status
 
-The contributor name and licenses have been selected. The human contributor’s own review and approval of the explanatory proof remain to be confirmed before publication. The revision date above is not a claim that these materials have already been published.
+The contributor name and licenses have been selected. The human contributor confirmed review and approval of the explanatory proof on 2026-12-05. The actual publication date is recorded separately from the document revision date.
 
 OEIS AI policy: https://oeis.org/wiki/Use_of_AI_for_OEIS_Submissions
